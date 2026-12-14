@@ -92,6 +92,11 @@ Future Improvements
 - Alert correlation and anomaly detection.
 - SIEM integration.
 
+AI Assistance
+
+AI tools were used as development assistants for code explanations, debugging support, documentation and learning.
+The project was reviewed, tested and developed through hands-on implementation and understanding of the underlying cybersecurity concepts.
+
 Author
 MeowWhoLaughs
 
