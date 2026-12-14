@@ -1,0 +1,25 @@
+{
+    "total_events": 9,
+    "failed_logins": 6,
+    "successful_logins": 2,
+    "account_lockouts": 1,
+    "alerts": [
+        {
+            "type": "ACCOUNT_LOCKOUT",
+            "severity": "MEDIUM",
+            "username": "Administrator",
+            "timestamp": "2026-12-14T10:07:00+05:30",
+            "description": "A Windows account was locked out."
+        },
+        {
+            "type": "POSSIBLE_BRUTE_FORCE",
+            "severity": "HIGH",
+            "source_ip": "192.168.1.50",
+            "failed_attempts": 5,
+            "window_minutes": 10,
+            "first_attempt": "2026-12-14T10:00:00+05:30",
+            "last_attempt": "2026-12-14T10:04:00+05:30",
+            "description": "Repeated failed logins from the same IP within the configured time window."
+        }
+    ]
+}
