@@ -91,6 +91,7 @@ Future Improvements
 - Geolocation enrichment for public IPs.
 - Alert correlation and anomaly detection.
 - SIEM integration.
+
 Author
 MeowWhoLaughs
 
